@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* { 
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background: url(Assets/bg2.jpg);
+    background-position: top left;
+    object-fit: cover;
+    object-position: top left;
+    background-repeat: no-repeat;
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    top: 0%;
+    margin: auto;
+}
+
+.box {
+    background-color: black;
+    height: 90vh;
+    width: 100%;
+    opacity: 0.67;
+    position: absolute;
+    top: 0%;
+    color: aliceblue;
+    margin: auto;
+}
+
+.nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav img {
+    color: red;
+    width: 157px;
+    position: relative;
+    z-index: 10;
+    margin-top: 20px;
+}
+
+.nav button {
+    position: relative;
+    z-index: 10;
+    background-color: red;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 28px;
+    margin-right: 25px;
+    font-weight: 650;
+}
+
+.middle {
+    position: relative;
+    z-index: 10;
+    height: 50vh;
+    width: 48vw;
+    font-family: "Martel Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 33px 0px 10px 300px;
+    padding: 30px 55px 10px 69px;
+    gap: 10px;
+}
+
+.middle h1 {
+    font-size: 60px;
+    font-weight: 650;
+    text-align: center;
+}
+
+.voo {
+    margin: 15px 1px 16px 1px;
+    font-size: 20px;
+    font-weight: 650;
+    text-align: center;
+}
+
+.search-input {
+    margin-top: 5px;
+}
+
+.search-input input {
+    width: 25vw;
+    height: 7vh;
+    border-radius: 3px;
+    background-color: black;
+    border: none;
+    border: 0.3px solid gray;
+    padding-left: 16px;
+    font-size: 18px;
+    color: white;
+}
+
+.search-input button {
+    width: 185px;
+    height: 7vh;
+    background-color: rgb(219, 17, 17);
+    border: none;
+    border-radius: 2px;
+    font-size: 20px;
+    ;
+}
+
+.search-input button svg {
+    height: 19px;
+    width: 36px;
+    margin: 4px -17px -2px -12px;
+}
+
+.search-input button ::placeholder {
+    color: white;
+}
+
+.bar {
+      content: '';
+    position:absolute;
+    box-sizing: border-box;
+    width: 100%;
+    height: 8px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    margin-top: -.25rem;
+    border-radius: inherit;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+}
+footer {
+  position: relative;
+  z-index: 10;
+  padding: 20px;
+}
+
+.trend{
+    font-size: 30px;
+    padding: 0px 117px 47px;
+}
+
+.photo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.photo img {
+    border-radius: 10px;
+}
+
+.more{
+    font-size: 27px;
+    padding: 70px 97px 28px;
+}
+.container1{
+   height: 40vh;
+   width: 250px;
+   padding: 25px 22px 4px 18px;
+   background-color: rgba(69, 55, 104, 0.418);
+   border-radius: 9px; 
+}
+
+.container1 p{
+    margin-top: 32px;
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+}
+.vector {
+    margin: 95px 0px 0px 195px;
+}
+
+.box2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+
+.freequent{
+    margin-top: 59px;
+    margin-left: 94px;
+}
+
+.plus{
+    font-size: 65px;
+    font-weight: 100;
+}
+
+.dum{
+    height: 50px;
+    width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 7px;
+    margin-left: 98px;
+    font-size: 27px;
+    padding: 16px ;
+    background-color: rgb(45, 45, 45);
+}
+
+.main2{
+    margin-left: 35px;
+}
+
+.button-two{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 70px 150px 9px 197px;
+    
+}
+
+.button-two input{
+    width: 40vw;
+    height: 7vh;
+    margin-top: 12px;
+    border-radius: 3px;
+    background-color: black;
+    border: none;
+    border: 0.3px solid gray;
+    padding-left: 16px;
+    font-size: 18px;
+    color: white;
+}
+.boro{
+    font-size: 18px;
+    font-weight: 450;
+}
+.puu{
+    margin: 104px 1px 2px 130px;
+    text-decoration: color(rgba(255, 255, 255, 0.7));
+}
+.footer-last{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 45px 0px 1px 130px;
+    gap: 14px;
+}
+
+.pukuchu a {
+    color: rgba(255, 255, 255, 0.7);
+}
+ .English{
+
+    color: rgb(243, 240, 240);
+    background-color: black;
+    padding: 2px 20px;
+    margin: 53px 3px 3px 124px;
+    border: 2px solid white;
+    border-radius: 4px;
+    font-size: 17px;
+    font-weight: 600;
+ }
+
+ .netflix{
+    padding: 26px 0px;
+    margin: 18px 6px 70px 124px;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 400;
+ }
+
+ .netflix p{
+    margin-top: 29px;
+    font-size: 13px;
+ }
